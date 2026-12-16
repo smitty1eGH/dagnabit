@@ -1,0 +1,7 @@
+* DagNabit
+
+  Reads/writes structured documents (json/yaml) to a workbook.
+
+  Developers can review content in a spreadsheet application.
+
+  A CLI supports managing content in a terminal without a spreadsheet.

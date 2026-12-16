@@ -1,0 +1,32 @@
+{
+  "stringBasic": "Hello, world!",
+  "stringEscapes": "Quotes: \" | Backslash: \\ | Slash: \/ | Newline:\nTab:\t | Unicode: \u2713",
+  "stringEmpty": "",
+  "numberInteger": 42,
+  "numberNegative": -17,
+  "numberFloat": 3.14159,
+  "numberScientificPositive": 6.022e23,
+  "numberScientificNegative": 1.602E-19,
+  "booleanTrue": true,
+  "booleanFalse": false,
+  "nullValue": null,
+  "emptyObject": {},
+  "nestedObject": {
+    "id": 101,
+    "active": true,
+    "metadata": {
+      "created": "2026-11-21T21:30:00Z",
+      "owner": null
+    }
+  },
+  "emptyArray": [],
+  "homogeneousArray": ["alpha", "beta", "gamma"],
+  "mixedArray": [
+    "text",
+    123,
+    false,
+    null,
+    { "nestedInArray": true },
+    [1, 2, 3]
+  ]
+}
